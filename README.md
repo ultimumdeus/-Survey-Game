@@ -1,4 +1,4 @@
-# 제7차 생활 실태 조사 (Survey No. 7)
+# 폼폼 · 오늘의 질문 (FormForm · Today’s questions)
 
 > 평범한 질문 사이트인 줄 알았는데, 섞여 오는 질문 몇 개가 어딘가 이상합니다. 나폴리탄 괴담풍 심리 공포 웹 게임.
 
@@ -8,15 +8,15 @@
 
 **게임 하기:** https://ultimumdeus.github.io/-Survey-Game/
 
-제작자 후원: [Buy Me a Coffee](https://buymeacoffee.com/ultimumdeus) (게임 안에서는 엔딩 화면 맨 아래에만 작게 보입니다)
+제작자 후원: [Buy Me a Coffee](https://buymeacoffee.com/ultimumdeus) (게임 안에서는 화면 맨 아래에 작은 링크로만 있습니다)
 
 ## ⚠️ 콘텐츠 경고
 
 - 이 게임은 **심리 공포** 콘텐츠입니다: 낯선 질문, 감시당하는 느낌, 정체성의 혼란.
 - 피, 잔혹한 묘사, 자해·자살 관련 소재는 없습니다.
-- 시작 화면에서 공포 강도(약·중·강)를 고를 수 있습니다. 지금 이야기에는 저절로 나는 소리도, 갑자기 바뀌거나 놀라게 하는 화면도 어느 강도에도 없습니다.
+- 소리는 설정에서 켠 사람에게만 납니다. 놀라게 하는 큰 소리나 화면은 없습니다.
 - 초당 3회 이상 깜빡이는 효과는 쓰지 않습니다.
-- 화면 오른쪽 위 **설문 중단** 버튼은 어떤 연출에도 영향받지 않고 늘 같은 자리에서 동작하며, 누르면 즉시 평범한 메인 화면으로 돌아갑니다.
+- 화면 오른쪽 위 **설문 중단** 은 늘 같은 자리에 있고, 누르면 바로 메인 화면으로 돌아갑니다. 한 장면에서만 잠시 보이지 않습니다.
 - 혼자 응답하기에서 쓴 글에 자해·자살을 떠올리게 하는 말이 있으면, 게임을 멈추고 게임 밖의 안내(쉬어도 된다는 말과 상담 전화)와 "설문 멈추기" 버튼을 보여 줍니다. 그 글은 저장하지도 보내지도 않습니다. 계속하기를 고르면 그 판에는 화면 아래 생각 글이 더 나오지 않습니다. 정해 둔 낱말로 찾는 것이라 놓칠 수 있습니다.
 - 하다가 마음이 힘들어지면 언제든 멈추고 쉬어도 됩니다. 이야기할 곳이 필요하면 한국은 109, 미국은 988로 전화할 수 있습니다.
 
@@ -30,16 +30,16 @@
 - 이야기가 내 답에 반응하는 것은 모두 기기 안의 규칙으로만 만들며, 그 답을 어디에도 보내지 않습니다.
 - 진행 상황은 브라우저 `localStorage`에만 저장됩니다 (메인 화면 > 기록 > "저장된 기록 모두 지우기"로 삭제). 혼자 응답하기의 내 답, 닉네임, 이야기 질문에 한 신고는 이 기기를 떠나지 않습니다. 섞여 나온 실제 플레이어 질문은 예외로, 거기에 단 답과 넘김·신고 횟수만 서버로 갑니다.
 - 한 번 열고 나면 인터넷이 없어도 열립니다. 서비스 워커가 이 사이트의 파일(페이지, `assets/`, 글꼴)만 기기에 저장하고, Firestore·Google·Firebase 요청이나 다른 사이트 요청은 건드리지도 저장하지도 않습니다.
-- 이야기 속 인물, 주소, 오류 글, "개발자 도구"는 모두 게임이 그린 것입니다. 플레이어의 실제 인터넷 주소나 기기 정보를 읽거나 보여 주지 않습니다.
+- 이야기 속 인물, 주소, 오류 글은 모두 게임이 그린 것입니다. 플레이어의 실제 인터넷 주소나 기기 정보를 읽거나 보여 주지 않습니다.
 - 모든 공포 연출은 게임 화면 안에서만 일어납니다. 실제 권한 요청, 알림, 새 창, 뒤로 가기 차단, 가짜 브라우저 경고창은 없습니다.
-- 실제 Google Forms를 비롯한 실존 서비스·기관·인물의 이름, 로고, 색 구성을 쓰지 않습니다. 브랜드와 직인은 모두 가상으로 만들었습니다.
+- 실제 Google Forms를 비롯한 실존 서비스·기관·인물의 이름, 로고, 색 구성을 쓰지 않습니다. 브랜드는 모두 가상으로 만들었습니다.
 
 ## 플레이 방법
 
-1. 처음에는 폼폼이 보낸 **알림 메일**이 보입니다. 열면 실제 온라인 설문처럼 **시작 페이지**(안내문, 예상 소요 시간, 개인정보 수집·이용 안내, 콘텐츠 경고, 공포 강도, 동의)가 나오고, 다음 페이지에서 응답 방식을 고릅니다.
-2. **혼자 응답하기**를 고르면 닉네임(이 화면에만 보이고 보내지 않음)을 정하고 폼폼 **"오늘의 질문"** 화면에서 시작합니다. 한 쪽이 하루입니다.
+1. 처음에는 폼폼이 보낸 **알림 메일**이 보입니다. 열면 실제 온라인 설문처럼 **시작 페이지**(안내문, 예상 소요 시간, 개인정보 수집·이용 안내, 콘텐츠 경고, 동의)가 나오고, 다음 페이지에서 응답 방식을 고릅니다.
+2. **혼자 응답하기**를 고르면 닉네임(이 화면에만 보이고 보내지 않음)을 정하고 폼폼 **"오늘의 질문"** 화면에서 시작합니다. 하루에 질문 다섯 개를 받고, 더 받는 날도 있습니다.
 3. 질문마다 답하거나, **넘기기**로 넘기거나, 이유를 골라 **신고**할 수 있습니다. 모두 답하거나 넘긴 뒤 **제출**하고, "내일 질문 받기"로 다음 날로 넘어갑니다.
-4. 화면에 있는 다른 기능도 써 볼 수 있습니다: 질문 찾기, 질문 남기기, 다른 사람들과 함께 응답하기, 내가 답한 질문 고치기, 게임 안의 개발자 도구와 내 메모. 컴퓨터를 잘 몰라도 읽을 수 있게 썼습니다.
+4. 화면에 있는 다른 기능도 써 볼 수 있습니다. 컴퓨터를 잘 몰라도 읽을 수 있게 썼습니다.
 5. 무엇을 하고 무엇을 남겼는지에 따라 결말이 달라집니다.
 6. 하다가 그만두면 다음에 그 자리부터 이어집니다. 결말을 본 뒤에는 처음부터 다시 할 수 있습니다.
 
@@ -63,32 +63,38 @@
 ### 다른 사람들과 함께 응답하기: 다른 질문을 받은 응답자 찾기
 
 1. **친구 방**: 한 명이 방을 만들어 6자리 코드나 링크를 보내고, 3~5명이 모이면 방장이 시작합니다. **랜덤 매치**: 주제(자유 모드 주제 목록)나 "아무 주제나"를 고르면 같은 주제의 방에 들어가거나 새 방을 엽니다("아무 주제나"는 어디든 붙습니다). 주제별 대기 인원이 보이고, 3명이 모이면 10초 카운트다운 뒤 시작하며 그사이 5명까지 더 들어옵니다. 90초 안에 3명이 안 모이면 "아무 주제나로 넓히기 / 계속 기다리기 / 자유 모드로 가기" 중 고릅니다.
-2. 라운드마다 한 명이 **조사원**이 되어 비슷하지만 다른 질문 두 개와 주제를 씁니다(보관함이나 내장 질문 쌍에서 뽑아도 됩니다). 조사원은 그 라운드에 답하지 않습니다. 3명일 때만 조사원도 대부분이 받은 질문에 답 하나를 내서 답이 셋이 되게 합니다.
+2. 비슷하지만 다른 질문 두 개는 게임이 보관함이나 내장 질문 쌍에서 뽑고, 모두가 답하고 투표합니다. 랜덤 매치와 3명인 방은 늘 이렇게 합니다. 친구 방에 4~5명이 모이면 방장이 대기실에서 **조사원**을 둘지 고릅니다. 조사원을 두면 라운드마다 한 명씩 돌아가며 질문 두 개와 주제를 쓰고(뽑아도 됩니다), 그 라운드에는 답하거나 투표하지 않습니다. 판 도중 3명이 되면 다음 라운드부터 조사원이 없습니다(질문을 쓰는 도중에 3명이 된 라운드만 조사원도 답 하나를 냅니다).
 3. **응답자** 중 무작위로 한 명이 두 번째 질문을 받습니다. 본인도 자기가 다른 질문을 받은 줄 모릅니다. 모두 주관식으로 답합니다(60자, 링크·연락처 차단).
 4. 답이 모이면 실제 설문의 주관식 응답 요약처럼 다수가 받은 질문, "응답 n개", 이름 없는 답이 섞인 순서로 한 줄씩 나옵니다. 그 아래 "다른 질문을 받은 응답은 무엇입니까?"에서 답 하나를 고릅니다(자기 답 제외, 조사원은 투표 안 함).
-5. 공개: **오염된 응답자**의 답이 붉게 바뀌고 실제로 받은 질문이 옆에 나오며, 줄마다 쓴 사람과 받은 표가 나옵니다. 표의 절반 이상이 맞으면 들킨 것이고 맞힌 사람이 1점씩, 아니면 오염된 응답자가 2점을 받습니다.
-6. 조사원을 돌아가며 인원수만큼 하고, 마지막에 설문 결과표 모양으로 순위가 나옵니다. 조사원은 질문 쌍을 보관함에 남기거나(보관함에서 뽑은 쌍이면 "좋았어요"·신고) 할 수 있고, 신고 3번이면 숨겨집니다.
+5. 공개: 결과표에 두 질문이 나뉘어 나오고, 답마다 쓴 사람, 투표한 사람, 점수가 보입니다. 표의 절반 이상이 맞으면 찾아낸 것이고 맞힌 사람이 1점씩, 아니면 다른 질문을 받은 응답자가 2점을 받습니다.
+6. 라운드를 인원수만큼 하고, 마지막에 설문 결과표 모양으로 순위가 나옵니다. 조사원은 질문 쌍을 보관함에 남기거나(보관함에서 뽑은 쌍이면 "좋았어요"·신고) 할 수 있고, 신고 3번이면 숨겨집니다.
+7. **등급**: 랜덤 매치에서 받은 점수는 쌓이고, 져도 줄지 않습니다. 0·3·10·25·50·100점에서 새 응답자, 성실한 응답자, 꼼꼼한 응답자, 믿을 만한 응답자, 눈썰미 좋은 응답자, 모범 응답자가 됩니다. 랜덤 방에서는 닉네임 옆에 등급 아이콘이 붙고, 누르면 이름과 점수가 나옵니다. 아이콘은 이 게임을 위해 직접 그린 픽셀아트이고(닉네임 옆은 12×12, 최종 결과는 24×24), 위의 세 등급은 5초에 한 번 짧게 반짝입니다(움직임 줄이기에서는 멈춤). 점수는 라운드가 공개될 때마다 한 번만 더해지므로 도중에 나가거나 방이 일찍 끝나도 공개된 라운드의 점수는 남습니다. 친구 방과 코드로 들어간 방의 점수는 쌓이지 않습니다.
 
-- 비밀 지키기(보안 규칙): 각 응답자의 질문은 그 사람과 조사원만 읽습니다. 대부분이 받은 질문은 투표가 열릴 때, 두 질문과 누가 다른 질문을 받았는지는 공개 때 열립니다. 답에는 이름이 없고, 누가 썼는지는 공개 때에만 읽힙니다. 답은 한 사람에 하나, 투표도 하나이며 자기 답에는 투표할 수 없습니다. 방장만 다음 단계로 넘기고, 시작은 3명 이상일 때만 됩니다.
-- 랜덤 방(모르는 사람끼리): 답은 40자까지, 닉네임과 질문·답에 금칙어·링크·연락처 차단, 답마다 신고. 서로 다른 3명이 신고한 답은 공개 때 쓴 사람을 방에서 내보냅니다(보안 규칙이 신고 3건을 확인). 조사원은 질문을 직접 쓰거나 보관함에서 뽑습니다.
+- 비밀 지키기(보안 규칙): 각 응답자의 질문은 그 사람과 조사원만 읽습니다. 조사원이 없는 라운드에는 방장의 화면(6초 안에 안 하면 다른 사람의 화면)이 질문을 뽑아 나눠 주는데, 화면에 보여 주지 않고 공개 전에는 그 사람도 다시 읽을 수 없습니다. 대부분이 받은 질문은 투표가 열릴 때, 두 질문과 누가 다른 질문을 받았는지는 공개 때 열립니다. 답에는 이름이 없고, 누가 썼는지는 공개 때에만 읽힙니다. 답은 한 사람에 하나, 투표도 하나이며 자기 답에는 투표할 수 없습니다. 방장만 다음 단계로 넘기고, 시작은 3명 이상일 때만 됩니다.
+- 랜덤 방(모르는 사람끼리): 답은 40자까지, 닉네임과 질문·답에 금칙어·링크·연락처 차단, 답마다 신고. 서로 다른 3명이 신고한 답은 공개 때 쓴 사람을 방에서 내보냅니다(보안 규칙이 신고 3건을 확인). 질문은 방의 주제에 맞는 쌍을 먼저 뽑습니다.
+- 쌓인 점수는 이 기기의 `localStorage`에만 있고, 방에는 등급 번호(1~6)만 적습니다. 등급은 보여 주기만 하고 게임의 어떤 판정에도 쓰지 않으며, 순위표도 없습니다.
 - 방은 3시간 뒤 만료되어 더 이상 읽거나 쓸 수 없습니다.
 
 ### 다른 플레이어의 질문
 
-- **주제**: 아이돌, 국내 배우, 해외 배우, 영화, 드라마, 애니·만화, 게임, 음악, 스포츠, 일상, 기타. 자유 모드 첫 페이지에서 관심 주제를 체크박스로 고르고(안 고르면 전체), 고른 주제의 질문이 적으면 다른 주제에서, 그래도 적으면 주제별 연구소 기본 질문에서 채웁니다. 기본 질문은 "한빛생활연구소 기본 질문"으로 표시되고, 답을 서버로 보내지 않으며 다른 응답자 비율도 보여 주지 않습니다.
+- **주제**: 아이돌, 국내 배우, 해외 배우, 영화, 드라마, 애니·만화, 게임, 음악, 스포츠, 일상, 기타. 자유 모드 첫 페이지에서 관심 주제를 체크박스로 고르고(안 고르면 전체), 고른 주제의 질문이 적으면 다른 주제에서, 그래도 적으면 주제별 기본 질문에서 채웁니다. 기본 질문은 "폼폼 기본 질문"으로 표시되고, 답을 서버로 보내지 않으며 다른 응답자 비율도 보여 주지 않습니다.
 - **남기기**: 자유 모드의 "질문 남기기"에서, 주제 하나, 질문 하나, 답하는 방식(객관식·체크박스·단답·장문), 선택지를 적어 올립니다. 이름은 선택이고 비우면 "익명"입니다.
 - **막는 것**: 연락처, 사는 곳, 실명 같은 개인정보를 묻는 질문, 실존 인물의 소문·사생활·외모 비하·성적인 내용, 혐오 표현, 링크, 금칙어. 등록 화면에 "실존 인물의 사생활이나 확인되지 않은 소문을 묻는 질문은 삭제될 수 있습니다"가 붙고, 신고 3번이면 숨겨집니다. 받을 때도 다시 거릅니다.
 - **답하기**: 질문 위에 "이 답은 익명으로 질문자에게 전달됩니다"가 붙습니다. 답하기 싫으면 "이 질문 넘기기"로 넘기며, 이야기 진행에는 영향이 없습니다. 넘기거나 답한 질문은 같은 기기에 다시 나오지 않습니다.
 - **결과 보기**: 답한 사람은 "다른 응답자 n%가 같은 답을 골랐습니다"를 봅니다. 질문을 남긴 사람은 자유 모드의 "내가 남긴 질문"에서 응답 수, 선택지별 막대그래프, 주관식 최근 답 목록을 보고, 답마다 신고할 수 있습니다. 신고 3번이면 그 답의 글이 지워집니다.
-- **고르는 방식**: 많이 넘겨진 질문일수록 덜 나오고, 넘김이 5번 이상이면서 답보다 많으면 빠집니다. 혼자 응답하기에는 실제 플레이어의 질문이 먼저 섞이고, 모자라면 미리 써 둔 질문으로 채웁니다. 미리 써 둔 질문의 답은 어디에도 보내지 않고, 보이는 응답 수와 비율은 모두 실제 플레이어의 것입니다.
+- **고르는 방식**: 많이 넘겨진 질문일수록 덜 나오고, 넘김이 5번 이상이면서 답보다 많으면 빠집니다. 혼자 응답하기에는 실제 플레이어의 질문이 먼저 섞이고, 모자라면 미리 써 둔 질문으로 채웁니다. 미리 써 둔 질문의 답은 어디에도 보내지 않습니다. 자유 모드에 보이는 응답 수와 비율은 실제 플레이어의 것입니다. 혼자 응답하기에서는 실제 플레이어의 질문만 그렇고, 이야기 질문과 미리 써 둔 질문에 보이는 수는 게임이 지어낸 것입니다.
 
 ## 언어
 
 한국어가 기본이며 영어를 지원합니다. 질문과 생각 글의 문체는 언어별로 따로 작성했습니다. 혼자 응답하기는 두 언어로 끝까지 할 수 있고, 시작한 언어가 끝까지 이어집니다. 메인 화면 또는 설정에서 바꿀 수 있습니다.
 
+## 소리 출처
+
+피아노 소리는 Alexander Holm의 [Salamander Grand Piano V3](https://archive.org/details/SalamanderGrandPianoV3)([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/))를 고쳐 썼고, 바이올린 소리는 [VSCO 2 Community Edition](https://versilian-studios.com/vsco-community/)(CC0)입니다.
+
 ## 접근성
 
-공포 강도(약·중·강), 애니메이션 줄이기(시스템 설정을 따름), 글자 크기(100·115·130%), 고대비 모드. 모든 문항은 터치와 키보드로 풀 수 있고, 조작 요소는 최소 44px 높이입니다.
+애니메이션 줄이기(시스템 설정을 따름), 글자 크기(100·115·130%), 고대비 모드. 모든 문항은 터치와 키보드로 풀 수 있고, 조작 요소는 최소 44px 높이입니다.
 
 ---
 
@@ -96,10 +102,10 @@
 
 **Play:** https://ultimumdeus.github.io/-Survey-Game/
 
-**Survey No. 7** is a psychological horror game disguised as an ordinary question site, made with TypeScript + Vite. On the fictional FormForm service, people post questions for each other and answer them. In **Answer on your own**, something is off about a few of the questions that reach you. Each page is one day: answer, skip or report each question, and try the rest of the site along the way. What you do and what you leave behind decides the ending. This page gives no solutions and no endings; this repository holds only the finished site. **Free mode** is a plain survey of questions players leave for each other: answer, leave your own and see the results. **Play with others** (3 to 5 players, by code, link or random match): each round an investigator writes two similar questions, one respondent secretly gets the second, and everyone votes for the answer to the different question. After one visit the game opens without internet (a hand-written service worker caches only this site's own files). Korean by default, with separately written English.
+**FormForm · Today’s questions** is a psychological horror game disguised as an ordinary question site, made with TypeScript + Vite. On the fictional FormForm service, people post questions for each other and answer them. In **Answer on your own**, something is off about a few of the questions that reach you. You get five questions a day, and more on some days: answer, skip or report each question, and try the rest of the site along the way. What you do and what you leave behind decides the ending. This page gives no solutions and no endings; this repository holds only the finished site. **Free mode** is a plain survey of questions players leave for each other: answer, leave your own and see the results. **Play with others** (3 to 5 players, by code, link or random match): each round everyone gets a question and one respondent secretly gets a similar but different one (with four or five friends, someone can write the questions), and everyone votes for the answer to the different question. After one visit the game opens without internet (a hand-written service worker caches only this site's own files). Korean by default, with separately written English.
 
-Content warning: psychological horror (strange questions, being watched, identity confusion). No gore, no self-harm themes. The story has no sounds that play by themselves, nothing that flashes and nothing that jumps out. A **Stop survey** button in the top-right corner always returns to the main screen immediately. If something you write in Answer on your own mentions hurting yourself, the game stops and a note from outside it comes up with crisis lines; what you wrote is not saved or sent. It looks for a set list of words, so it can miss some. If it ever feels like too much, stop and rest; if you need someone to talk to, call 988 in the US or 109 in Korea.
+Content warning: psychological horror (strange questions, being watched, identity confusion). No gore, no self-harm themes. Sound is off until you turn it on in the settings. Nothing flashes and nothing jumps out. **Stop survey** in the top-right corner returns to the main screen at once; it is out of sight for one scene only. If something you write in Answer on your own mentions hurting yourself, the game stops and a note from outside it comes up with crisis lines; what you wrote is not saved or sent. It looks for a set list of words, so it can miss some. If it ever feels like too much, stop and rest; if you need someone to talk to, call 988 in the US or 109 in Korea.
 
-Privacy: the story's answers stay on your device. What is sent, anonymously, is a question you choose to leave in free mode (with the name on it), your answers to other players' questions, skips and reports of those questions, and what you write in Play with others. The people, addresses, error messages and "developer tools" in the story are drawn by the game; it never reads your real internet address or device details.
+Privacy: the story's answers stay on your device. What is sent, anonymously, is a question you choose to leave in free mode (with the name on it), your answers to other players' questions, skips and reports of those questions, and what you write in Play with others. The people, addresses and error messages in the story are drawn by the game; it never reads your real internet address or device details.
 
-Support the maker: [Buy Me a Coffee](https://buymeacoffee.com/ultimumdeus) (in the game it appears only at the bottom of ending screens).
+Support the maker: [Buy Me a Coffee](https://buymeacoffee.com/ultimumdeus) (in the game it is only a small link at the bottom of the page).
